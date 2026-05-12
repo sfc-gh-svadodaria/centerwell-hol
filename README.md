@@ -2,6 +2,13 @@
 
 A guided hands-on lab demonstrating Snowflake **Cortex Code** capabilities: AI-assisted database creation, dynamic table pipelines, architecture documentation, and Snowflake Intelligence data agents — all driven by natural language prompts.
 
+What will you Learn?
+        Generate Test Data with AI
+        Create Data pipeline to move data from Bronze->Silver->Gold
+        Create Architecture Diagram
+        Build Snowlfake Intelligence Data Agent so business users can talk to your data in natural language
+
+
 ---
 
 ## Prerequisites
@@ -155,15 +162,3 @@ Select **Claude Opus 4.7** from the model drop-down to use for the remainder of 
 
 ---
 
-## Tips for Presenters
-
-- Run each prompt live to show Cortex Code's real-time AI capabilities
-- Pause after Prompt 1 to let the audience explore Database Explorer
-- The dynamic table refresh in Prompt 3 demonstrates pipeline automation
-- The agent in Prompt 6 makes for a great interactive Q&A moment with the audience
-
----
-
-## License
-
-Internal Snowflake use only.
