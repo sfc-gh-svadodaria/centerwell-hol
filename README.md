@@ -152,8 +152,6 @@ Select **Claude Opus 4.7** from the model drop-down to use for the remainder of 
 | File | Description |
 |------|-------------|
 | `README.md` | This lab guide |
-| `centerwell_home_health_setup.sql` | Full SQL setup script (database, tables, data, dynamic tables) |
-| `centerwell_pharmacy_setup.sql` | Companion pharmacy database setup (bonus) |
 
 ---
 
