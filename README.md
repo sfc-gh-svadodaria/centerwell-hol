@@ -2,11 +2,12 @@
 
 A guided hands-on lab demonstrating Snowflake **Cortex Code** capabilities: AI-assisted database creation, dynamic table pipelines, architecture documentation, and Snowflake Intelligence data agents — all driven by natural language prompts.
 
-What will you Learn?
-        - Generate Test Data with AI
-        - Create Data pipeline to move data from Bronze->Silver->Gold
-        - Create Architecture Diagram
-        - Build Snowlfake Intelligence Data Agent so business users can talk to your data in natural language
+**What Will You Learn?:**
+1. Generate Test Data with AI
+2. Create Data pipeline to move data from Bronze->Silver->Gold
+3. Generate Basic Architecture Diagram
+4. Build Snowlfake Intelligence Data Agent so business users can talk to your data in natural language
+
 
 
 ---
